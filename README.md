@@ -48,6 +48,4 @@ Includes:
 5. MECE Framework
 6. Hypotheses
 7. Dataset Documentation
-8. Data Dictionary
-9. Database Design
-10. Final Report
+8. Final Report Insights
